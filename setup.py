@@ -51,7 +51,7 @@ setup(
     url='http://github.com/geopython/stetl',
     long_description=readme + "\n" + changes + "\n" + credits,
     long_description_content_type="text/markdown",
-    packages=find_packages(exclude=['tests']),
+    packages=find_packages(include=["stetl*"]),
     namespace_packages=['stetl'],
     include_package_data=True,
     package_data={'': ['*.cfg','*.xml','*.gml']},
